@@ -85,7 +85,7 @@ Para utilizar tal função será necessario utilizar o metodo PUT e colocando o 
 ````
 http://127.0.0.1:5000/(id do paciente)/(id do leito)
 ````
-Isso lhe voltara um JSON com as seguintes informação:
+Isso lhe retornará um JSON com as seguintes informações:
 ````
 {
     "mensagem": "{Nome do paciente} foi atribuído ao leito {Numero do leito}"
@@ -103,7 +103,7 @@ Para utilizar tal função será necessario utilizar o metodo PUT e colocando o 
 ````
     http://127.0.0.1:5000/liberar/(idleito)
 ````
-imagem:
+Imagem demonstrativa:
 
 <img width="526" height="535" alt="image" src="https://github.com/user-attachments/assets/aacf9167-ceb0-4902-9606-ede9eaacabc8" />
 
@@ -112,7 +112,7 @@ Para utilizar tal função será necessario utilizar o metodo GET e colocando o 
 ````
     http://127.0.0.1:5000/status/paciente
 ````
-Isso lhe voltara um JSON com as seguintes informações de cada paciente:
+Isso lhe retornará um JSON com as seguintes informações de cada paciente:
 
 ````
     {
@@ -124,7 +124,7 @@ Isso lhe voltara um JSON com as seguintes informações de cada paciente:
     }
 ````
 
-imagem:
+Imagem demonstrativa:
 
 <img width="526" height="828" alt="image" src="https://github.com/user-attachments/assets/f8caf92c-bc87-4e1c-a8ea-ca07854761f5" />
 
@@ -134,7 +134,7 @@ Para utilizar tal função será necessario utilizar o metodo GET e colocando o 
 ````
     http://127.0.0.1:5000/status/leito
 ````
-Isso lhe voltara um JSON com as seguintes informações de cada leito:
+Isso lhe retornará um JSON com as seguintes informações de cada leito:
 
 ````
     {
@@ -143,6 +143,6 @@ Isso lhe voltara um JSON com as seguintes informações de cada leito:
         "status": "Se o leito esta OCUPADO,LIVRE E MANUTENÇÂO"
     }
 ````
-imagem:
+Imagem demonstrativa:
 
 <img width="551" height="828" alt="image" src="https://github.com/user-attachments/assets/03188d70-c111-4507-a659-2bc350255a5b" />
